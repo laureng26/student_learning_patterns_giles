@@ -2,10 +2,10 @@
 This project uses unsupervised machine learning to identify student learning patterns by grouping students with similar academic behaviors.
 
 ## Download Data
-The data/raw directory already contains the data downloaded from Kaggle. If you want a more updated version, download `student_performance.csv` from `https://www.kaggle.com/datasets/adilshamim8/student-performance-and-learning-style/data`
+Download the full data zip from `https://www.kaggle.com/datasets/anlgrbz/student-demographics-online-education-dataoulad/data` and place into 
 
 ## Steps to Reproduce Results
-1. Run all cells in notebooks/eda.ipynb to reproduce overall data figures (optional)
+1. Run all cells in notebooks/initial_eda.ipynb to reproduce overall data info (optional)
 2. Run all cells in src/cleaning.ipynb to clean data
-3. Run all cells in notebooks/before_cluster.ipynb to reproduce cleaned data figures (optional)
+3. Run all cells in notebooks/before_cluster.ipynb and notebooks/distribution_eda.ipynb to reproduce cleaned data figures (optional)
 4. 
