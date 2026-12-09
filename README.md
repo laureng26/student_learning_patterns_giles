@@ -2,7 +2,7 @@
 This project uses unsupervised machine learning to identify student learning patterns by grouping students with similar academic behaviors.
 
 ## Download Data
-Download the full data zip from `https://www.kaggle.com/datasets/anlgrbz/student-demographics-online-education-dataoulad/data` and place into the data/raw folder.
+Download the full data zip from `https://www.kaggle.com/datasets/anlgrbz/student-demographics-online-education-dataoulad/data` and upzip the csv files into the data/raw folder.
 
 ## Steps to Reproduce Results
 1. Run all cells in notebooks/initial_eda.ipynb to reproduce overall data info (optional)
